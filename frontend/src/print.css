@@ -1,0 +1,180 @@
+@media screen {
+  .print-root {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .print-root {
+    display: block !important;
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    visibility: visible;
+    pointer-events: auto;
+    color: #111;
+    background: white;
+    font-family: Palatino, "Palatino Linotype", Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.45;
+  }
+
+  .print-root h1,
+  .print-root h2,
+  .print-root h3 {
+    font-family: Palatino, "Palatino Linotype", Georgia, serif;
+    color: #111;
+  }
+
+  .print-root h1 {
+    font-size: 18pt;
+    margin: 0 0 0.4rem;
+  }
+
+  .print-root h2 {
+    font-size: 14pt;
+    margin: 1.1rem 0 0.35rem;
+  }
+
+  .print-root h3 {
+    font-size: 12pt;
+    margin: 0.8rem 0 0.25rem;
+  }
+
+  .print-root .prose,
+  .print-root .message-text {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+
+  .print-root .blurred,
+  .print-root img {
+    filter: none !important;
+    user-select: auto !important;
+  }
+
+  .print-root .sensitive-cover,
+  .print-root .show-hint,
+  .print-root .text-button {
+    display: none !important;
+  }
+
+  .print-root .table-scroll {
+    overflow: visible !important;
+    max-width: 100%;
+  }
+
+  .print-root table,
+  .print-root table.report-table {
+    width: 100%;
+    min-width: 0 !important;
+    max-width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    font-size: 9.5pt;
+  }
+
+  .print-root thead {
+    display: table-header-group;
+  }
+
+  .print-root tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .print-root th,
+  .print-root td {
+    border-bottom: 1px solid #bbb;
+    text-align: left;
+    vertical-align: top;
+    padding: 4px 6px;
+    background: white !important;
+    color: #111 !important;
+    overflow-wrap: break-word;
+  }
+
+  .print-root .col-id { width: 9%; }
+  .print-root .col-when { width: 20%; }
+  .print-root .col-from { width: 18%; }
+  .print-root .col-message { width: 27%; }
+  .print-root .col-category { width: 16%; }
+  .print-root .col-severity { width: 10%; }
+
+  .print-root .year-note,
+  .print-root .print-accounts,
+  .print-footer {
+    color: #111;
+  }
+
+  .print-accounts {
+    margin: 0 0 0.6rem;
+    padding-left: 1.1rem;
+  }
+
+  .year-note {
+    margin: 0.35rem 0 0;
+    font-size: 9pt;
+  }
+
+  .print-footer {
+    margin-top: 1.4rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #bbb;
+    font-size: 9pt;
+  }
+
+  .appendix-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 4mm;
+  }
+
+  .print-root h2,
+  .print-root h3 {
+    break-after: avoid;
+  }
+
+  .appendix-shot {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin: 0 0 4mm;
+    width: 100%;
+  }
+
+  .appendix-shot.is-narrow {
+    width: calc(50% - 2mm);
+  }
+
+  .appendix-shot figcaption {
+    margin: 0 0 2mm;
+    font-size: 9pt;
+  }
+
+  .appendix-shot img {
+    display: block;
+    max-width: 100%;
+    max-height: 220mm;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+}

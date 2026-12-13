@@ -1,6 +1,7 @@
 import { useId } from "react";
 import { CATEGORIES, asCategory, asSeverity, type Category } from "../types";
 import { categoryLabel } from "../copy";
+import { DateInput } from "./DateInput";
 
 export function CategorySelect({
   value,
@@ -36,13 +37,7 @@ export function ScreenshotDateField({
   return (
     <div className={wide ? "field field-wide" : "field"}>
       <label htmlFor={id}>Screenshot taken on</label>
-      <input
-        id={id}
-        type="date"
-        value={value}
-        aria-describedby={hintId}
-        onChange={(event) => onChange(event.target.value)}
-      />
+      <DateInput id={id} type="date" value={value} aria-describedby={hintId} onCommit={onChange} />
       <p id={hintId} className="quiet">
         Helps turn 'Today' and 'Yesterday' into real dates.
       </p>

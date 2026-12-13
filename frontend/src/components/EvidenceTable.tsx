@@ -5,6 +5,7 @@ import { findImage, groupByAccount } from "../state/entries";
 import { useReceipts } from "../state/store";
 import type { ImageItem, MessageDraft } from "../state/types";
 import type { TimelineEntry } from "../types";
+import { DateInput } from "./DateInput";
 import { CategorySelect, SeveritySelect } from "./Fields";
 import { SensitiveTextarea } from "./Sensitive";
 
@@ -50,6 +51,7 @@ function WhenCell({
 }) {
   const { dispatch } = useReceipts();
   const [open, setOpen] = useState(false);
+  const [dating, setDating] = useState(false);
   const shown = draft.timestampOverride
     ? formatStamp(draft.timestampOverride)
     : entry.timestamp_iso
@@ -69,13 +71,16 @@ function WhenCell({
         <p className="quiet">{relativeStamp(entry.timestamp_raw) ? "Using the screenshot date" : "Filled from the previous line"}</p>
       )}
       {entry.needs_review && <span className="badge">Needs review</span>}
-      {entry.needs_review && !image.referenceDate && (
+      {(dating || (entry.needs_review && !image.referenceDate)) && (
         <label className="inline-date">
           <span>Set screenshot date</span>
-          <input
+          <DateInput
             type="date"
             value={image.referenceDate}
-            onChange={(event) => dispatch({ type: "patch-image", localId: image.localId, referenceDate: event.target.value })}
+            onCommit={(next) => {
+              setDating(true);
+              dispatch({ type: "patch-image", localId: image.localId, referenceDate: next });
+            }}
           />
         </label>
       )}
@@ -85,11 +90,11 @@ function WhenCell({
         </button>
       )}
       {open && (
-        <input
+        <DateInput
           type="datetime-local"
           aria-label={`Correct date and time for ${label}`}
           value={value}
-          onChange={(event) => patch({ timestampOverride: overrideValue(event.target.value) })}
+          onCommit={(next) => patch({ timestampOverride: overrideValue(next) })}
         />
       )}
       {draft.timestampOverride && (

@@ -1,4 +1,5 @@
 import { overrideValue } from "../format";
+import { DateInput } from "./DateInput";
 import { CategorySelect, SeveritySelect } from "./Fields";
 import { SensitiveTextarea } from "./Sensitive";
 import { useReceipts } from "../state/store";
@@ -30,10 +31,10 @@ export function MessageEditor({ image, index, compact = false }: { image: ImageI
       {entry?.needs_review && <span className="badge">Needs review</span>}
       <label className="field field-wide">
         <span>Correct date and time</span>
-        <input
+        <DateInput
           type="datetime-local"
           value={message.timestampOverride ?? ""}
-          onChange={(event) => patch({ timestampOverride: overrideValue(event.target.value) })}
+          onCommit={(next) => patch({ timestampOverride: overrideValue(next) })}
         />
       </label>
       <label className="field">

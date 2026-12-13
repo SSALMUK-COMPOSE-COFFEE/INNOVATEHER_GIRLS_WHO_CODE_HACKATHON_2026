@@ -1,0 +1,31 @@
+name: receipts
+services:
+  app:
+    build:
+      context: .
+      args:
+        VITE_PUBLIC_DEMO: "1"
+    env_file: backend/.env
+    environment:
+      TRUST_PROXY: "1"
+      EXTRACT_PER_CLIENT_DAY: "30"
+      EXTRACT_TOTAL_DAY: "200"
+      REPORT_PER_CLIENT_DAY: "12"
+      REPORT_TOTAL_DAY: "60"
+      STATIC_DIR: /srv/app/static
+    ports:
+      - "127.0.0.1:18134:8000"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 512m
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: 5m
+        max-file: "2"

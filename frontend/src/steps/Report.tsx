@@ -35,7 +35,7 @@ export function Report() {
 
   return (
     <section className="step">
-      <h2>Report</h2>
+      <h2 tabIndex={-1}>Report</h2>
       <p className="lede">
         Choose who will read this, then draft a report from the lines you included. You can edit every section before
         you print.

@@ -1,3 +1,4 @@
+import { useEffect, useRef } from "react";
 import { HideContentToggle } from "./components/HideContent";
 import { PrintReport } from "./components/PrintReport";
 import { Stepper } from "./components/Stepper";
@@ -9,6 +10,16 @@ import { Upload } from "./steps/Upload";
 
 export function App() {
   const { state } = useReceipts();
+  const shownStep = useRef(state.step);
+
+  useEffect(() => {
+    if (shownStep.current === state.step) return;
+    shownStep.current = state.step;
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (document.activeElement && document.activeElement !== document.body) return;
+    document.querySelector<HTMLElement>("#content h2")?.focus({ preventScroll: true });
+  }, [state.step]);
+
   return (
     <>
       <div className="shell no-print">

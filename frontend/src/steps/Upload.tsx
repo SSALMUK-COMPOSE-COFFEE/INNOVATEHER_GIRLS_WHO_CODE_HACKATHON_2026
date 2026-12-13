@@ -32,7 +32,7 @@ export function Upload() {
 
   return (
     <section className="step">
-      <h2>Make a clear record from the screenshots you already have.</h2>
+      <h2 tabIndex={-1}>Make a clear record from the screenshots you already have.</h2>
       <p className="lede">
         Receipts reads each image and lines the messages up by time and account, so you can correct them in one place
         and draft a report. Closing this tab deletes the images and the draft.

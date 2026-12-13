@@ -20,7 +20,7 @@ export function EvidenceLog() {
 
   return (
     <section className="step">
-      <h2>Evidence log</h2>
+      <h2 tabIndex={-1}>Evidence log</h2>
       <p className="lede">
         The lines are in time order. Correct anything that was misread, set any missing dates, and uncheck a line to
         leave it out of the report.

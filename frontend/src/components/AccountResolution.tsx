@@ -96,9 +96,16 @@ export function AccountResolution({
         </div>
       )}
       {needsUnconfirmedConfirm && (
-        <p className="warning" role="alert">
-          {UNCONFIRMED_TEXT}
-        </p>
+        <div className="warning" role="alert">
+          <p>{UNCONFIRMED_TEXT}</p>
+          {typed && (
+            <div className="choice-row">
+              <button type="button" className="button secondary" onClick={() => resolve("typed")}>
+                {`This is "${typed}"`}
+              </button>
+            </div>
+          )}
+        </div>
       )}
       {needsHandConfirm && !singleConflict && (
         <p className="warning" role="alert">

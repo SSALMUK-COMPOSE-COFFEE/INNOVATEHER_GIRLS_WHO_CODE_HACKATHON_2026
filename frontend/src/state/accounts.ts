@@ -27,7 +27,8 @@ export interface ReportGateState {
   ready: boolean;
 }
 
-export const UNCONFIRMED_TEXT = "No account name was readable here. Confirm who this conversation is with.";
+export const UNCONFIRMED_TEXT =
+  "No account name was read from this screenshot. Look at it and choose who this conversation is with.";
 export const MANUAL_ACCOUNT_TEXT = "Add the account name for the messages you entered by hand.";
 export const CONFIRM_NAME_TEXT = "Confirm this account name before it is used in the log.";
 
@@ -165,7 +166,7 @@ export function decisionText(image: ImageItem): string {
   }
   if (image.accountChoice === "linked") return `Filed under "${image.account}" (as shown).`;
   if (image.accountChoice === "group") return "Names kept as shown.";
-  if (image.accountChoice === "confirmed") return `Confirmed as "${image.account}".`;
+  if (image.accountChoice === "typed" || image.accountChoice === "confirmed") return `Confirmed as "${image.account}".`;
   return "";
 }
 
@@ -194,7 +195,7 @@ export function settleAccount(
   }
   return {
     readNames,
-    account: typed || image.account.trim(),
+    account: "",
     linkedTo: "",
     accountConfirmed: false,
     accountChoice: "",
@@ -242,6 +243,9 @@ export function resolveAccount(image: ImageItem, choice: Exclude<AccountChoice, 
     };
   }
   if (choice === "group") return { ...image, accountConfirmed: true, accountChoice: "group" };
+  if (choice === "typed" && image.readNames.length === 0 && image.typedAccount.trim()) {
+    return { ...image, account: image.typedAccount.trim(), linkedTo: "", accountConfirmed: true, accountChoice: "typed" };
+  }
   if (choice === "confirmed" && image.account.trim()) {
     return { ...image, account: image.account.trim(), linkedTo: "", accountConfirmed: true, accountChoice: "confirmed" };
   }
@@ -260,7 +264,7 @@ export function resetAccountChoice(image: ImageItem): ImageItem {
     const conflict = Boolean(typed) && !namesEqual(typed, read);
     return { ...image, account: read, linkedTo: "", accountConfirmed: !conflict, accountChoice: "" };
   }
-  return { ...image, accountConfirmed: false, accountChoice: "", linkedTo: "" };
+  return { ...image, account: "", accountConfirmed: false, accountChoice: "", linkedTo: "" };
 }
 
 export function upsertLink(links: AccountLink[], account: string, linkedTo: string): AccountLink[] {

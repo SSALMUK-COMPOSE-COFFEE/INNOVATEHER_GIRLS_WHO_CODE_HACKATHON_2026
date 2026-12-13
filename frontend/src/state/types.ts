@@ -2,7 +2,7 @@ import type { Category, ExtractResponse, Recipient, ReportStatus, TimelineRespon
 
 export type Step = 1 | 2 | 3;
 
-export type AccountChoice = "" | "shown" | "misread" | "linked" | "confirmed" | "group";
+export type AccountChoice = "" | "shown" | "misread" | "linked" | "typed" | "confirmed" | "group";
 
 export interface MessageDraft {
   timestampRaw: string;

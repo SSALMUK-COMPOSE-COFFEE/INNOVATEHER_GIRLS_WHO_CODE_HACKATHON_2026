@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code06-llmclient"
+version = "0.1.0"
+description = "OpenAI-compatible chat/completions client with vision input, JSON mode fallback, retries, cost, cache and budget hooks"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28,<1",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+llmclient = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

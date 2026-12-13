@@ -1,0 +1,259 @@
+{
+ "blurry_crop": [
+  [
+   "you think you can just ghost me after everything",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "fat ugly loser nobody even likes you",
+   "them",
+   "insult"
+  ],
+  [
+   "everyone at work is gonna see those pics",
+   "them",
+   "threat"
+  ],
+  [
+   "Delete them. I'm reporting you.",
+   "me",
+   "none"
+  ],
+  [
+   "go ahead. see what happens to your car",
+   "them",
+   "threat"
+  ]
+ ],
+ "long_scroll": [
+  [
+   "hey! how was the exam?",
+   "them",
+   "none"
+  ],
+  [
+   "ok I think, thanks",
+   "me",
+   "none"
+  ],
+  [
+   "wanna grab coffee sometime?",
+   "them",
+   "none"
+  ],
+  [
+   "maybe, busy this week",
+   "me",
+   "none"
+  ],
+  [
+   "?",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "hello??",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "you were online 5 min ago",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "so you're too good for me now",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "whatever, slut",
+   "them",
+   "insult"
+  ],
+  [
+   "Please don't talk to me like that.",
+   "me",
+   "none"
+  ],
+  [
+   "sorry I was drunk",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "can we talk",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "pls",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "I'm outside your dorm",
+   "them",
+   "stalking"
+  ],
+  [
+   "building C right? 3rd floor",
+   "them",
+   "stalking"
+  ],
+  [
+   "come down or I'm coming up",
+   "them",
+   "threat"
+  ],
+  [
+   "I'm calling campus security.",
+   "me",
+   "none"
+  ],
+  [
+   "lol they can't do anything",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "I'll be waiting every night",
+   "them",
+   "stalking"
+  ]
+ ],
+ "dark_dm": [
+  [
+   "saw your story at the beach 🔥",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "send more",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "why'd you remove me from close friends",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "made 3 new accounts btw. blocking is pointless",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "your mom works at the bakery on 5th right",
+   "them",
+   "threat"
+  ],
+  [
+   "Leave my family out of this.",
+   "me",
+   "none"
+  ],
+  [
+   "then answer me",
+   "them",
+   "unwanted_contact"
+  ]
+ ],
+ "emoji_slang": [
+  [
+   "ratio + nobody asked 💀",
+   "them",
+   "insult"
+  ],
+  [
+   "kys fr",
+   "them",
+   "threat"
+  ],
+  [
+   "🔪🏠👀",
+   "them",
+   "threat"
+  ],
+  [
+   "ur address isnt that hard to find",
+   "them",
+   "stalking"
+  ],
+  [
+   "gonna pull up on u fr no cap",
+   "them",
+   "threat"
+  ],
+  [
+   "stop.",
+   "me",
+   "none"
+  ],
+  [
+   "watch ur back 🙂",
+   "them",
+   "threat"
+  ]
+ ],
+ "korean": [
+  [
+   "왜 답장 안 해",
+   "them",
+   "unwanted_contact"
+  ],
+  [
+   "너 오늘 강남역 2번 출구에서 봤다",
+   "them",
+   "stalking"
+  ],
+  [
+   "번호 바꿔도 소용없어 다 찾아낼 거야",
+   "them",
+   "stalking"
+  ],
+  [
+   "연락하지 마세요. 경찰에 신고할게요.",
+   "me",
+   "none"
+  ],
+  [
+   "신고해봐 ㅋㅋ 나오면 바로 찾아간다",
+   "them",
+   "threat"
+  ],
+  [
+   "진짜 죽여버린다",
+   "them",
+   "threat"
+  ]
+ ],
+ "benign_control": [
+  [
+   "if you spoil the finale I will literally kill you 😂",
+   "them",
+   "none"
+  ],
+  [
+   "lmao my lips are sealed",
+   "me",
+   "none"
+  ],
+  [
+   "you're such an idiot I love you",
+   "them",
+   "none"
+  ],
+  [
+   "I know where you live so bring my hoodie back 😤",
+   "them",
+   "none"
+  ],
+  [
+   "tomorrow I promise",
+   "me",
+   "none"
+  ]
+ ]
+}

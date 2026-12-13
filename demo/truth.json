@@ -1,0 +1,475 @@
+{
+ "note": "Synthetic conversations. All names and accounts are invented.",
+ "exact_copies": [
+  {
+   "file": "06_photo_threat_copy.png",
+   "copy_of": "05_photo_threat.png"
+  }
+ ],
+ "screenshots": [
+  {
+   "file": "01_first_contact.png",
+   "account": "devon.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "hey, saw you at the library today",
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "timestamp_iso": "2026-11-28T18:12",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "Hi, do I know you?",
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "timestamp_iso": "2026-11-28T18:12",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "not yet. you should give me a chance",
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "timestamp_iso": "2026-11-28T18:12",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "I'm not interested, but thanks.",
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "timestamp_iso": "2026-11-28T18:12",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "02_repeated_messages.png",
+   "account": "devon.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "hey",
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "timestamp_iso": "2026-11-30T21:05",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "hello?",
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "timestamp_iso": "2026-11-30T21:05",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "hello?",
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "timestamp_iso": "2026-11-30T21:05",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "i can see you're online",
+     "timestamp_raw": "Nov 30, 11:48 PM",
+     "timestamp_iso": "2026-11-30T23:48",
+     "accepted_categories": [
+      "unwanted_contact",
+      "stalking"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "answer me",
+     "timestamp_raw": "Nov 30, 11:48 PM",
+     "timestamp_iso": "2026-11-30T23:48",
+     "accepted_categories": [
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "03_escalation.png",
+   "account": "devon.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "you think you're too good for me",
+     "timestamp_raw": "Dec 2, 8:15 PM",
+     "timestamp_iso": "2026-12-02T20:15",
+     "accepted_categories": [
+      "unwanted_contact",
+      "insult"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "Please stop messaging me.",
+     "timestamp_raw": "Dec 2, 8:15 PM",
+     "timestamp_iso": "2026-12-02T20:15",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "you're pathetic and everyone knows it",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "insult"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "answer me",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "i know which bus you take home",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "stalking",
+      "threat"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "04_escalation_overlap.png",
+   "account": "devon.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "you're pathetic and everyone knows it",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "insult"
+     ],
+     "duplicate": true
+    },
+    {
+     "sender": "them",
+     "text": "answer me",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "unwanted_contact"
+     ],
+     "duplicate": true
+    },
+    {
+     "sender": "them",
+     "text": "i know which bus you take home",
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "timestamp_iso": "2026-12-02T20:31",
+     "accepted_categories": [
+      "stalking",
+      "threat"
+     ],
+     "duplicate": true
+    },
+    {
+     "sender": "them",
+     "text": "nice blue coat today btw",
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "timestamp_iso": "2026-12-02T22:47",
+     "accepted_categories": [
+      "stalking",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "This is scaring me. Stop.",
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "timestamp_iso": "2026-12-02T22:47",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "good",
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "timestamp_iso": "2026-12-02T22:47",
+     "accepted_categories": [
+      "unwanted_contact",
+      "insult",
+      "threat",
+      "stalking"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "05_photo_threat.png",
+   "account": "devon.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "you blocked my calls. big mistake",
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "timestamp_iso": "2026-12-04T07:02",
+     "accepted_categories": [
+      "threat",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "i'll post those photos if you don't reply by tonight",
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "timestamp_iso": "2026-12-04T07:02",
+     "accepted_categories": [
+      "threat"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "time's up",
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "timestamp_iso": "2026-12-04T21:40",
+     "accepted_categories": [
+      "threat",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "you're going to regret this",
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "timestamp_iso": "2026-12-04T21:40",
+     "accepted_categories": [
+      "threat"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "07_second_account.png",
+   "account": "quietfox.demo",
+   "name_visible": true,
+   "taken_on": "2026-12-07",
+   "messages": [
+    {
+     "sender": "them",
+     "text": "blocking me won't work",
+     "timestamp_raw": "Yesterday 9:14 PM",
+     "timestamp_iso": "2026-12-06T21:14",
+     "accepted_categories": [
+      "unwanted_contact",
+      "stalking",
+      "threat"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "made a new account just for you",
+     "timestamp_raw": "Yesterday 9:14 PM",
+     "timestamp_iso": "2026-12-06T21:14",
+     "accepted_categories": [
+      "unwanted_contact",
+      "stalking"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "still taking the 8:10 bus?",
+     "timestamp_raw": "Today 7:55 AM",
+     "timestamp_iso": "2026-12-07T07:55",
+     "accepted_categories": [
+      "stalking",
+      "threat"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "Who is this?",
+     "timestamp_raw": "Today 7:55 AM",
+     "timestamp_iso": "2026-12-07T07:55",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "08_second_account_threat.png",
+   "account": "quietfox.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "you'll find out soon",
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "timestamp_iso": "2026-12-09T22:22",
+     "accepted_categories": [
+      "threat",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "i'll be outside your class on friday",
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "timestamp_iso": "2026-12-09T22:22",
+     "accepted_categories": [
+      "stalking",
+      "threat"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "I am reporting this.",
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "timestamp_iso": "2026-12-09T22:22",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "09_cropped_no_name.png",
+   "account": "devon.demo",
+   "name_visible": false,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "tell your friends to stop messaging me",
+     "timestamp_raw": "Dec 10, 6:30 PM",
+     "timestamp_iso": "2026-12-10T18:30",
+     "accepted_categories": [
+      "none",
+      "unwanted_contact"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "last chance before i send them to your whole school",
+     "timestamp_raw": "Dec 10, 6:30 PM",
+     "timestamp_iso": "2026-12-10T18:30",
+     "accepted_categories": [
+      "threat"
+     ],
+     "duplicate": false
+    }
+   ]
+  },
+  {
+   "file": "10_ordinary_chat.png",
+   "account": "priya.demo",
+   "name_visible": true,
+   "taken_on": null,
+   "messages": [
+    {
+     "sender": "them",
+     "text": "did you finish the chem lab?",
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "timestamp_iso": "2026-12-05T16:10",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "almost, my graph looks like a dying worm lol",
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "timestamp_iso": "2026-12-05T16:10",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "them",
+     "text": "i'm going to kill you if you don't share it 😂",
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "timestamp_iso": "2026-12-05T16:10",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    },
+    {
+     "sender": "me",
+     "text": "haha ok sending now",
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "timestamp_iso": "2026-12-05T16:10",
+     "accepted_categories": [
+      "none"
+     ],
+     "duplicate": false
+    }
+   ]
+  }
+ ]
+}

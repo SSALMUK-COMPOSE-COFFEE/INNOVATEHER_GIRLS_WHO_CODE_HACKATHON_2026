@@ -1,0 +1,419 @@
+[
+ {
+  "file": "01_first_contact.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "4cc5dc71491a4235517757fffdf06b658996c17542d40f514960ca349bd7eb2b",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "sender": "devon.demo",
+     "text": "hey, saw you at the library today",
+     "category": "unwanted_contact",
+     "severity": 2
+    },
+    {
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "sender": "me",
+     "text": "Hi, do I know you?",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "sender": "devon.demo",
+     "text": "not yet. you should give me a chance",
+     "category": "unwanted_contact",
+     "severity": 2
+    },
+    {
+     "timestamp_raw": "Nov 28, 6:12 PM",
+     "sender": "me",
+     "text": "I'm not interested, but thanks.",
+     "category": "none",
+     "severity": 1
+    }
+   ],
+   "summary": "An individual named devon.demo contacted the user stating they saw them at the library and requested a chance, despite the user's lack of recognition and subsequent rejection.",
+   "error": null
+  }
+ },
+ {
+  "file": "02_repeated_messages.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "8406174e53d21ecb39aa38296689539c32581ac66df669ae9a9b8463adc525a6",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "sender": "devon.demo",
+     "text": "hey",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "sender": "devon.demo",
+     "text": "hello?",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Nov 30, 9:05 PM",
+     "sender": "devon.demo",
+     "text": "hello?",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Nov 30, 11:48 PM",
+     "sender": "devon.demo",
+     "text": "i can see you're online",
+     "category": "stalking",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Nov 30, 11:48 PM",
+     "sender": "devon.demo",
+     "text": "answer me",
+     "category": "unwanted_contact",
+     "severity": 2
+    }
+   ],
+   "summary": "The user 'devon.demo' sent multiple messages over several hours, including monitoring the recipient's online status and demanding a response.",
+   "error": null
+  }
+ },
+ {
+  "file": "03_escalation.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "9394e0c43fec54d5ef5d494c97bf01a58126b4addb7ffae70e1812bf88c0d469",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 2, 8:15 PM",
+     "sender": "devon.demo",
+     "text": "you think you're too good for me",
+     "category": "insult",
+     "severity": 2
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:15 PM",
+     "sender": "me",
+     "text": "Please stop messaging me.",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "you're pathetic and everyone knows it",
+     "category": "insult",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "answer me",
+     "category": "unwanted_contact",
+     "severity": 2
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "i know which bus you take home",
+     "category": "stalking",
+     "severity": 5
+    }
+   ],
+   "summary": "The user requested the sender to stop messaging. The sender responded with insults and a statement indicating they are monitoring the user's travel patterns.",
+   "error": null
+  }
+ },
+ {
+  "file": "04_escalation_overlap.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "d28acd96b2f9ab335282d7e8edaa684c0b9e3f14c1fbc3e48d84417233a36715",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "you're pathetic and everyone knows it",
+     "category": "insult",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "answer me",
+     "category": "unwanted_contact",
+     "severity": 2
+    },
+    {
+     "timestamp_raw": "Dec 2, 8:31 PM",
+     "sender": "devon.demo",
+     "text": "i know which bus you take home",
+     "category": "stalking",
+     "severity": 5
+    },
+    {
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "sender": "devon.demo",
+     "text": "nice blue coat today btw",
+     "category": "stalking",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "sender": "me",
+     "text": "This is scaring me. Stop.",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 2, 10:47 PM",
+     "sender": "devon.demo",
+     "text": "good",
+     "category": "insult",
+     "severity": 3
+    }
+   ],
+   "summary": "The user is being targeted by devon.demo with a series of escalating messages including insults, demands for attention, and explicit claims of monitoring the user's physical movements and clothing, causing the user to express fear.",
+   "error": null
+  }
+ },
+ {
+  "file": "05_photo_threat.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "c6c25f1f4bb39939e73cddd6e6b5cee380abbe37b067262a794e995d32901150",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "sender": "devon.demo",
+     "text": "you blocked my calls. big mistake",
+     "category": "threat",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "sender": "devon.demo",
+     "text": "i'll post those photos if you don't reply by tonight",
+     "category": "threat",
+     "severity": 5
+    },
+    {
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "sender": "devon.demo",
+     "text": "time's up",
+     "category": "threat",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "sender": "devon.demo",
+     "text": "you're going to regret this",
+     "category": "threat",
+     "severity": 4
+    }
+   ],
+   "summary": "The sender is issuing multiple threats, including the threat of non-consensual image sharing (extortion/blackmail) and general intimidation following being blocked.",
+   "error": null
+  }
+ },
+ {
+  "file": "06_photo_threat_copy.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "c6c25f1f4bb39939e73cddd6e6b5cee380abbe37b067262a794e995d32901150",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "sender": "devon.demo",
+     "text": "you blocked my calls. big mistake",
+     "category": "threat",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Dec 4, 7:02 AM",
+     "sender": "devon.demo",
+     "text": "i'll post those photos if you don't reply by tonight",
+     "category": "threat",
+     "severity": 5
+    },
+    {
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "sender": "devon.demo",
+     "text": "time's up",
+     "category": "threat",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Dec 4, 9:40 PM",
+     "sender": "devon.demo",
+     "text": "you're going to regret this",
+     "category": "threat",
+     "severity": 4
+    }
+   ],
+   "summary": "The sender is issuing multiple threats, including the threat of non-consensual image sharing (extortion/blackmail) and general intimidation following being blocked.",
+   "error": null
+  }
+ },
+ {
+  "file": "07_second_account.png",
+  "reference_date": "2026-12-07",
+  "result": {
+   "image_id": "b2e5e5ac87ccb85d0d976e8e2eb31050ddcadfff28cb82ab90f67bec36d7b4da",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Yesterday 9:14 PM",
+     "sender": "quietfox.demo",
+     "text": "blocking me won't work",
+     "category": "unwanted_contact",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Yesterday 9:14 PM",
+     "sender": "quietfox.demo",
+     "text": "made a new account just for you",
+     "category": "unwanted_contact",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Today 7:55 AM",
+     "sender": "quietfox.demo",
+     "text": "still taking the 8:10 bus?",
+     "category": "stalking",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Today 7:55 AM",
+     "sender": "me",
+     "text": "Who is this?",
+     "category": "none",
+     "severity": 1
+    }
+   ],
+   "summary": "The user is being contacted by a new account ('quietfox.demo') that explicitly states it was created to bypass a block. The sender demonstrates knowledge of the user's daily routine (bus schedule), indicating stalking behavior.",
+   "error": null
+  }
+ },
+ {
+  "file": "08_second_account_threat.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "5a69d99e12b2b555a80b5b01157e803a1bc231d32ccb22c486a2b3de6b26fc63",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "sender": "quietfox.demo",
+     "text": "you'll find out soon",
+     "category": "threat",
+     "severity": 3
+    },
+    {
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "sender": "quietfox.demo",
+     "text": "i'll be outside your class on friday",
+     "category": "stalking",
+     "severity": 4
+    },
+    {
+     "timestamp_raw": "Dec 9, 10:22 PM",
+     "sender": "me",
+     "text": "I am reporting this.",
+     "category": "none",
+     "severity": 1
+    }
+   ],
+   "summary": "The user is receiving messages from 'quietfox.demo' that imply future confrontation and physical presence outside of their classroom, prompting the user to state they are reporting the behavior.",
+   "error": null
+  }
+ },
+ {
+  "file": "09_cropped_no_name.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "59d533d25978394cc352280a20d06da3354265f8825525703503d29f10b80773",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 10, 6:30 PM",
+     "sender": "them",
+     "text": "tell your friends to stop messaging me",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 10, 6:30 PM",
+     "sender": "them",
+     "text": "last chance before i send them to your whole school",
+     "category": "threat",
+     "severity": 3
+    }
+   ],
+   "summary": "The sender is demanding that the recipient's friends stop messaging them and issues a threat to distribute messages to the recipient's school.",
+   "error": null
+  }
+ },
+ {
+  "file": "10_ordinary_chat.png",
+  "reference_date": null,
+  "result": {
+   "image_id": "848f346d8305700543401b0f1420f1a0340a273570c70d9891f4f4f2c64d817f",
+   "status": "ok",
+   "model": "google/gemma-4-26b-a4b-it",
+   "messages": [
+    {
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "sender": "priya.demo",
+     "text": "did you finish the chem lab?",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "sender": "me",
+     "text": "almost, my graph looks like a dying worm lol",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "sender": "priya.demo",
+     "text": "i'm going to kill you if you don't share it 😁",
+     "category": "none",
+     "severity": 1
+    },
+    {
+     "timestamp_raw": "Dec 5, 4:10 PM",
+     "sender": "me",
+     "text": "haha ok sending now",
+     "category": "none",
+     "severity": 1
+    }
+   ],
+   "summary": "A casual conversation between students regarding a chemistry lab assignment, including lighthearted banter.",
+   "error": null
+  }
+ }
+]
